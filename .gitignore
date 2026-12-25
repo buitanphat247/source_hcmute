@@ -1,0 +1,52 @@
+# Environment & local secrets (NEVER commit)
+.env
+**/.env
+**/.env.local
+**/.env.*.local
+
+# Raw APK / Split APK binaries, extracted dumps & native libraries
+*.apk
+*.xapk
+*.apks
+*.aab
+*.zip
+*.so
+*.dex
+*.hbc
+APK_Extracted/
+Hermes_Source/
+Reconstructed_Source/
+resources/
+sources/
+tools/
+config/*.apk
+config/manifest.json
+
+# Signing keystores & certificates
+*.keystore
+*.jks
+*.p12
+!Recovered_Project/android/app/debug.keystore
+
+# Extracted key reports & sensitive reverse-engineering documentation
+Reports/
+MERGED_REPORTS.md
+**/FULL_WIRING_AUDIT.json
+**/CLIENT_CONFIG_EXTRACTED.json
+
+# Dependencies & build artifacts
+**/node_modules/
+**/.gradle/
+**/android/build/
+**/android/app/build/
+**/android/app/.cxx/
+**/android/local.properties
+**/android/app/src/main/assets/index.android.bundle
+
+# OS / IDE / Logs
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+

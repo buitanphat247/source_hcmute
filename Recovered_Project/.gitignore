@@ -1,0 +1,41 @@
+# Local environment variables & secrets (NEVER commit to GitHub)
+.env
+.env.local
+.env.*.local
+
+# Node dependencies
+node_modules/
+
+# Bundled JS / Hermes outputs
+android/app/src/main/assets/index.android.bundle
+*.jsbundle
+*.hbc
+
+# Android / Gradle build caches & local SDK path
+android/.gradle/
+android/build/
+android/app/build/
+android/app/.cxx/
+android/local.properties
+*.apk
+*.aab
+
+# Release keystores & secrets (keep standard RN debug.keystore for local debug builds)
+*.keystore
+*.jks
+*.p12
+!android/app/debug.keystore
+
+# Audit / test generated outputs
+FULL_WIRING_AUDIT.json
+coverage/
+
+# OS / IDE / Logs
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-error.log*
+.vscode/
+.idea/
+

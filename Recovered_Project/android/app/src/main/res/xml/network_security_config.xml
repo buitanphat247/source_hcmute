@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">portal_api.vhu.edu.vn</domain>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">daotao-api.ukh.psctelecom.com.vn</domain>
+    </domain-config>
+    <domain-config>
+        <domain includeSubdomains="true">uel.edu.vn</domain>
+        <trust-anchors>
+            <certificates src="system"/>
+            <certificates src="@raw/globalsign_root_r46"/>
+        </trust-anchors>
+    </domain-config>
+    <domain-config>
+        <domain includeSubdomains="true">huflit.edu.vn</domain>
+        <trust-anchors>
+            <certificates src="system"/>
+            <certificates src="@raw/sectigo_pub_server_root_r46"/>
+            <certificates src="@raw/sectigo_public_server_auth_ca_dv_r36"/>
+        </trust-anchors>
+    </domain-config>
+    <domain-config>
+        <domain includeSubdomains="true">hcmute.edu.vn</domain>
+        <trust-anchors>
+            <certificates src="system"/>
+            <certificates src="@raw/sslcom_tls_rsa_root_ca_2022"/>
+        </trust-anchors>
+    </domain-config>
+</network-security-config>
